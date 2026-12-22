@@ -1,6 +1,6 @@
-# github.com-karterisg
+# Hi, I'm karterisg 👋
 
-Ασχολούμαι με την ανάπτυξη εφαρμογών web και βάσεων δεδομένων, κυρίως με **.NET**, **Blazor** και **SQL Server**.
+I focus on developing web applications and databases, mainly with **.NET**, **Blazor**, and **SQL Server**.
 
 ### 💻 Tech Stack
 ![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -12,9 +12,9 @@
 ![Visual Studio 2026](https://img.shields.io/badge/Visual%20Studio%202026-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 ![My Skills](https://skillicons.dev/icons?i=dotnet,cs,visualstudio)
 
-### 🛠️ Τι φτιάχνω
-- Web εφαρμογές και UI με **Blazor** και **.NET 10 / .NET 11**
-- Σχεδιασμό βάσεων δεδομένων, queries και procedures σε **SQL Server**
+### 🛠️ What I Build
+- Web applications and UIs with **Blazor** and **.NET 10 / .NET 11**
+- Database design, queries, and stored procedures in **SQL Server**
 
 ### 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
@@ -24,6 +24,7 @@
 <p align="center">
   <img src="https://ghchart.rshah.org/512BD4/karterisg" alt="karterisg's GitHub Contributions" />
 </p>
+
 ### 🚀 Projects
-- **Project 1:** Σύντομη περιγραφή (π.χ. *Διαχείριση εργασιών με Blazor & SQL Server*)
-- **Project 2:** Σύντομη περιγραφή (π.χ. *Web API με .NET 10*)
+- **[PasswordManager](https://github.com/karterisg/PasswordManager):** Password management application built with **.NET**
+- **[TicketFlow](https://github.com/karterisg/TicketFlow):** Ticketing and request management system built with **.NET**
