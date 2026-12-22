@@ -8,6 +8,8 @@
 ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Visual Studio 2022](https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
+![Visual Studio 2026](https://img.shields.io/badge/Visual%20Studio%202026-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 
 ### 🛠️ Τι φτιάχνω
 - Web εφαρμογές και UI με **Blazor** και **.NET 10 / .NET 11**
