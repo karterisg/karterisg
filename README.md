@@ -3,14 +3,11 @@
 I focus on developing web applications and databases, mainly with **.NET**, **Blazor**, and **SQL Server**.
 
 ### 💻 Tech Stack
-![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![.NET 11](https://img.shields.io/badge/.NET%2011-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Visual Studio 2022](https://img.shields.io/badge/Visual%20Studio%202022-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![Visual Studio 2026](https://img.shields.io/badge/Visual%20Studio%202026-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
-![My Skills](https://skillicons.dev/icons?i=dotnet,cs,visualstudio)
+![.NET](https://img.shields.io/badge/-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![C#](https://img.shields.io/badge/-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![Microsoft SQL Server](https://custom-icon-badges.demolab.com/badge/-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/-5C2D91?style=for-the-badge&logo=visual-studio&logoColor=white)
 
 ### 🛠️ What I Build
 - Web applications and UIs with **Blazor** and **.NET 10 / .NET 11**
