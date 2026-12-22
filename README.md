@@ -17,8 +17,7 @@
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
 
 ### 📈 Contribution Graph
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=karterisg&theme=tokyo-night)
-
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
 ### 🚀 Projects
 - **Project 1:** Σύντομη περιγραφή (π.χ. *Διαχείριση εργασιών με Blazor & SQL Server*)
 - **Project 2:** Σύντομη περιγραφή (π.χ. *Web API με .NET 10*)
