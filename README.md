@@ -16,8 +16,8 @@
 ### 📊 GitHub Stats
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
 
-### 📈 Contribution Graph
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
+### 🟩 Contributions
+![karterisg's GitHub chart](https://ghchart.rshah.org/karterisg)
 ### 🚀 Projects
 - **Project 1:** Σύντομη περιγραφή (π.χ. *Διαχείριση εργασιών με Blazor & SQL Server*)
 - **Project 2:** Σύντομη περιγραφή (π.χ. *Web API με .NET 10*)
