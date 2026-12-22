@@ -1,6 +1,6 @@
 # Hi, I'm karterisg 👋
 
-I focus on developing web applications and databases, mainly with **.NET**, **Blazor**, and **SQL Server**.
+I focus on developing web applications and databases, mainly with **.NET 10 / 11**, **Blazor**, **C#**, and **SQL Server**, using **Visual Studio 2022 / 2026** and **HTML**.
 
 ### Languages and Tools
 <p align="left">
@@ -17,7 +17,7 @@ I focus on developing web applications and databases, mainly with **.NET**, **Bl
 - Database design, queries, and stored procedures in **SQL Server**
 
 ### 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=karterisg&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### 🟩 Contributions
 
